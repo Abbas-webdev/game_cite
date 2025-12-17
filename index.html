@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <header>
+        <div class="main-banner">
+
+            <nav class="navbar">
+                <div class="logo">
+                    <img src="img/logo.png" alt="">
+                </div>
+
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">Our Shop</a></li>
+                    <li><a href="#">Product Details</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><span id="openmenu" href="#" class="btn-signin">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </span></li>
+                </ul>
+            </nav>
+            <!-- hidden meni basladi -->
+            <div id="hiddenmenu" class="hiddenmenu">
+
+                <div class="cart-header">
+                    <h3>Sizin Səbətiniz</h3>
+                    <button id="closemenu" class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+
+                <div id="cart_items" class="cart-items">
+
+                    <!-- <div class="cart-item">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/4/4a/Call_of_Duty_Modern_Warfare_3_2023_Key_Art.jpg"
+                            alt="Oyun">
+                        <div class="item-info">
+                            <h4>Call of Duty: MW3</h4>
+                            <p>$55.00</p>
+
+                        </div>
+                        <i class="fa-solid fa-trash remove-icon"></i>
+                    </div> -->
+
+                </div>
+
+                <div class="cart-footer">
+                    <div class="total-row">
+                        <span>Cəmi:</span>
+                        <span id="total-price" class="total-price">$85.00</span>
+                    </div>
+                    <button class="checkout-btn">Sifarişi Rəsmiləşdir</button>
+                </div>
+
+            </div>
+            <!-- hidden meni bitti -->
+
+            <div class="hero-container">
+
+                <div class="left-content">
+                    <h6 class="subtitle">WELCOME TO LUGX</h6>
+                    <h1 class="main-title">BEST <span class="highlight">GAMING</span> SITE EVER!</h1>
+                    <p class="description">
+                        LUGX Gaming is free Bootstrap 5 HTML CSS website template for your gaming websites. You can
+                        download and use this layout for commercial purposes. Please tell your friends about TemplateMo.
+                    </p>
+
+                    <div class="search-box">
+                        <input type="text" placeholder="Type Something">
+                        <button>SEARCH NOW</button>
+                    </div>
+                </div>
+
+                <div class="right-content">
+                    <div class="game-card">
+                        <span class="price-tag">$22</span>
+                        <img src="img/banner-image.jpg" alt="Game Character">
+                        <div class="discount-circle">-40%</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="sc1">
+            <div class="container">
+                <h1 style="margin-bottom: 50px;">Trending Games</h1>
+                <div class="cards" id="cards"></div>
+            </div>
+        </section>
+
+        <section class="sc2">
+            <div class="container">
+                <h1 style="margin-bottom: 50px;">Most Played</h1>
+                <div id="cards1" class="cards"></div>
+            </div>
+        </section>
+
+        <section class="sc3">
+
+        </section>
+    </main>
+
+    <footer>
+        <h4>Copyright © 2048 LUGX Gaming Company. All rights reserved. Design: TemplateMo</h4>
+    </footer>
+    <script src="script.js"> </script>
+</body>
+
+</html>
